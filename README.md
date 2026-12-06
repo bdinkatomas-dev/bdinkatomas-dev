@@ -5,4 +5,4 @@
 - 😄 Pronouns: He/Him
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Fun+fact:Touch+more+grass)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Fun+fact:Touch+more+grass   )](https://git.io/typing-svg)
